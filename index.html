@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КГУ «Шәкәрім атындағы №5 көпсалалы гимназия»</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <div class="logo-text">
+          <span class="logo-title">КГУ «Шәкәрім атындағы №5 көпсалалы гимназия»</span>
+          <span class="logo-sub">Үздік педагог клубы</span>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#prikaz" class="nav-link">Бұйрық</a>
+        <a href="#teachers" class="nav-link">Педагогтар</a>
+        <a href="#plans" class="nav-link">Жоспарлар</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Мәзір">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1 class="hero-title">КГУ «Шәкәрім атындағы №5 көпсалалы гимназия»</h1>
+      <a href="#teachers" class= "btn">Үздік педагогтар &nbsp;→</a>
+    </div>
+  </section>
+
+  <!-- БҰЙРЫҚ -->
+  <section class="section" id="prikaz">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Бұйрық</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="prikaz-card">
+        <div class="prikaz-body">
+          <h3 class="prikaz-title">Педагогикалық құрамды тағайындау туралы бұйрық</h3>
+          <p class="prikaz-text">
+            Осы бұйрық негізінде ағымдағы оқу жылына мектептің педагогикалық құрамы бекітіледі.
+            Бұйрықта мұғалімдердің тізімі, олардың лауазымдары, жүктемелері мен міндеттері
+            білім беру мекемесінің оқу жоспарына сәйкес көрсетілген.
+          </p>
+          <div class="prikaz-meta">
+            <span class="meta-tag">Күні: 01.09.2025</span>
+            <span class="meta-tag">№: 142</span>
+          </div>
+          <a href="assets/docs/prikaz.pdf" class="btn btn-primary" download>
+            <span> Бұйрықты жүктеу (PDF)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПЕДАГОГТАР -->
+  <section class="section section-gray" id="teachers">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Үздік педагогтар</h2>
+        <div class="section-line"></div>
+        <p class="section-desc">Мектебіміздің 12 үздік педагогы</p>
+      </div>
+      <div class="teachers-grid" id="teachersGrid"></div>
+    </div>
+  </section>
+
+  <!-- ЖОСПАРЛАР -->
+  <section class="section" id="plans">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Оқу жоспарлары</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="plans-tabs">
+        <button class="tab-btn active" data-tab="current">Ағымдағы жыл (2024–2025)</button>
+        <button class="tab-btn" data-tab="prev">Өткен жыл (2023–2024)</button>
+      </div>
+
+      <!-- Ағымдағы жыл -->
+      <div class="tab-content active" id="tab-current">
+        <div class="docs-grid">
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4>Жылдық жұмыс жоспары</h4>
+              <p>2024–2025 жылғы оқу қызметінің негізгі жоспары</p>
+            </div>
+            <a href="assets/docs/plan-2024-annual.pdf" class="btn btn-outline" download>Жүктеу</a>
+          </div>
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4>Пәндер бойынша оқу жоспары</h4>
+              <p>Пәндер мен сыныптар бойынша сағаттарды бөлу</p>
+            </div>
+            <a href="assets/docs/plan-2024-subjects.pdf" class="btn btn-outline" download>Жүктеу</a>
+          </div>
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4>Күнтізбелік жоспар</h4>
+              <p>Іс-шаралар, мерекелер мен оқиғалар кестесі</p>
+            </div>
+            <a href="assets/docs/plan-2024-calendar.pdf" class="btn btn-outline" download>Жүктеу</a>
+          </div>
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4>Тәрбие жұмысының жоспары</h4>
+              <p>Сыныптан тыс тәрбие шараларының бағдарламасы</p>
+            </div>
+            <a href="assets/docs/plan-2024-vospit.pdf" class="btn btn-outline" download>Жүктеу</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Өткен жыл -->
+      <div class="tab-content" id="tab-prev">
+        <div class="docs-grid">
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4>Жылдық жұмыс жоспары</h4>
+              <p>2023–2024 жылғы оқу қызметінің негізгі жоспары</p>
+            </div>
+            <a href="assets/docs/plan-2023-annual.pdf" class="btn btn-outline" download>Жүктеу</a>
+          </div>
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4>Пәндер бойынша оқу жоспары</h4>
+              <p>Пәндер мен сыныптар бойынша сағаттарды бөлу</p>
+            </div>
+            <a href="assets/docs/plan-2023-subjects.pdf" class="btn btn-outline" download>Жүктеу</a>
+          </div>
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4>Күнтізбелік жоспар</h4>
+              <p>Іс-шаралар, мерекелер мен оқиғалар кестесі</p>
+            </div>
+            <a href="assets/docs/plan-2023-calendar.pdf" class="btn btn-outline" download>Жүктеу</a>
+          </div>
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4>Жоспар орындалуы туралы есеп</h4>
+              <p>2023–2024 оқу жоспарының орындалуы бойынша қорытынды есеп</p>
+            </div>
+            <a href="assets/docs/plan-2023-report.pdf" class="btn btn-outline" download>Жүктеу</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">КГУ «Шәкәрім атындағы №5 көпсалалы гимназия»</div>
+      <p class="footer-text">© 2025 Барлық құқықтар қорғалған</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Педагог — КГУ №5 гимназия</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="teacher-page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <div class="logo-text">
+          <span class="logo-title">КГУ «Шәкәрім атындағы №5 көпсалалы гимназия»</span>
+          <span class="logo-sub">Үздік педагог клубы</span>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="index.html#prikaz" class="nav-link">Бұйрық</a>
+        <a href="index.html#teachers" class="nav-link">Педагогтар</a>
+        <a href="index.html#plans" class="nav-link">Жоспарлар</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Мәзір">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- BACK -->
+  <div class="back-bar">
+    <div class="container">
+      <a href="index.html#teachers" class="back-link">← Педагогтар тізіміне оралу</a>
+    </div>
+  </div>
+
+  <!-- TEACHER HERO -->
+  <div class="tp-hero" id="tpHero">
+    <div class="container tp-hero-inner">
+      <div class="tp-avatar" id="tpAvatar"></div>
+      <div class="tp-hero-info">
+        <div class="tp-badge" id="tpBadge"></div>
+        <h1 class="tp-name" id="tpName"></h1>
+        <p class="tp-subject" id="tpSubject"></p>
+        <p class="tp-exp" id="tpExp"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEACHER CONTENT -->
+  <div class="tp-content">
+    <div class="container tp-grid">
+
+      <!-- БИО -->
+      <div class="tp-card">
+        <h2 class="tp-card-title">📖 Өмірбаян</h2>
+        <div class="tp-divider"></div>
+        <p class="tp-bio" id="tpBio"></p>
+      </div>
+
+      <!-- ЖЕТІСТІКТЕР -->
+      <div class="tp-card">
+        <h2 class="tp-card-title">🏅 Жетістіктер мен марапаттар</h2>
+        <div class="tp-divider"></div>
+        <div class="tp-awards" id="tpAwards"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">КГУ «Шәкәрім атындағы №5 көпсалалы гимназия»</div>
+      <p class="footer-text">© 2025 Барлық құқықтар қорғалған</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="teacher.js"></script>
+</body>
+</html>
